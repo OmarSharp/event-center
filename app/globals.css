@@ -139,7 +139,7 @@
         }
     }
 
-    #explore-btn {
+    #view-btn {
         @apply border-dark-200 bg-dark-100 flex w-fit cursor-pointer  rounded-full border px-8 py-3.5 max-sm:w-full text-center;
 
         a {
@@ -155,11 +155,12 @@
         }
 
         .logo {
-            @apply flex flex-row items-center gap-2;
+            @apply flex flex-row items-center gap-2 rounded-lg;
 
             p {
                 @apply text-xl font-bold italic max-sm:hidden;
             }
+
         }
 
         ul {
