@@ -6,7 +6,7 @@ const Navbar = () => {
         <header>
             <nav>
                 <Link href='/' className="logo">
-                    <Image src="/icons/logoo.png" alt="logo" width={25} height={25} className="logo"  />
+                    <Image src="/icons/logoo.png" alt="logo" width={25} height={25}   />
 
                     <p>Event Center</p>
                 </Link>
